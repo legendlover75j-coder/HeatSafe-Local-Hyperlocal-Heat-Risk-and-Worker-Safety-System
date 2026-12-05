@@ -1,33 +1,136 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HeatSafe Local</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 60px 20px;
-      background: #f0f5f9;
-    }
-    .card {
-      max-width: 600px;
-      margin: auto;
-      padding: 35px;
-      background: white;
-      border-radius: 16px;
-    }
-    h1 { color: #e66b28; }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b3d">
+<title>HeatSafe Local</title>
+<style>
+:root{--navy:#102b3d;--navy2:#173e50;--teal:#147d70;--mint:#e7f4ef;--orange:#f17b4b;--ink:#1c303c;--muted:#70818b;--line:#e5ebee;--bg:#f4f7f8;--white:#fff;--red:#bd4c43;--amber:#bd7a26;--green:#267d62;--shadow:0 8px 26px #17364a0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:grid;grid-template-columns:238px 1fr}.side{background:var(--navy);color:#dce8ed;padding:24px 15px;display:flex;flex-direction:column;gap:26px}.brand{padding:0 10px;font-size:19px;font-weight:850;letter-spacing:-.7px;color:#fff}.brand span{color:#ff9b72}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db6c1;font-weight:600;margin-top:4px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;color:#b9cbd3;text-align:left;padding:12px 13px;border-radius:10px;font-weight:650;font-size:13px}.nav button.active,.nav button:hover{background:#ffffff16;color:white}.nav button i{display:inline-block;width:24px;font-style:normal;color:#9bd5c9}.sidefoot{margin-top:auto;padding:12px 10px;color:#9eb3bd;font-size:11px;border-top:1px solid #ffffff20}.main{min-width:0}.top{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px;position:sticky;top:0;z-index:5}.crumb{font-weight:750}.topright{display:flex;align-items:center;gap:12px}.live{display:flex;gap:7px;align-items:center;color:var(--green);font-size:11px;font-weight:750}.dot{width:7px;height:7px;background:#35a77e;border-radius:50%}.avatar{width:34px;height:34px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:var(--teal);font-weight:800}.content{max-width:1440px;margin:auto;padding:28px 32px 50px}.page{display:none}.page.active{display:block}.heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{color:var(--teal);font-size:10px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase}.heading h1{font-size:27px;letter-spacing:-.8px;margin:5px 0 3px}.sub{color:var(--muted);font-size:13px}.btn{border:0;border-radius:9px;padding:10px 14px;font-weight:750;font-size:12px}.primary{background:var(--teal);color:white}.primary:hover{background:#10695f}.dark{background:var(--navy);color:white}.soft{background:var(--mint);color:var(--teal)}.outline{background:white;border:1px solid var(--line);color:var(--ink)}.danger{background:#fff0ef;color:var(--red)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:17px}.stat,.panel,.sitecard{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.statlabel{color:var(--muted);font-size:11px;font-weight:650}.statvalue{font-size:27px;font-weight:820;letter-spacing:-1px;margin:7px 0 2px}.statnote{font-size:10px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.45fr 1fr;gap:15px}.panel{padding:19px;margin-bottom:15px}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.panelhead h2{font-size:15px;margin:0}.panelhead small{color:var(--muted)}.badge{display:inline-flex;align-items:center;gap:5px;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:800;background:#eef2f4;color:#586b75}.badge.green{background:#e6f4ed;color:#267d62}.badge.amber{background:#fff3df;color:#9b671d}.badge.red{background:#ffedeb;color:#b84c43}.site-list{display:grid;gap:10px}.site{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:11px}.siteicon{width:38px;height:38px;background:#edf5f3;color:var(--teal);display:grid;place-items:center;border-radius:10px;font-size:17px}.siteinfo{flex:1;min-width:0}.siteinfo b{display:block;font-size:12px}.siteinfo small{color:var(--muted);font-size:10px}.risknum{font-size:12px;font-weight:850}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #cad6db;border-radius:12px;font-size:12px}.alertrow{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}.alertrow:last-child{border:0}.alertmark{width:8px;height:8px;border-radius:50%;margin-top:5px;background:var(--orange);flex:none}.alertrow b{display:block;font-size:12px}.alertrow small{color:var(--muted);font-size:10px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quick button{padding:15px 10px;text-align:left;background:#f7faf9;border:1px solid var(--line);border-radius:11px;color:var(--ink)}.quick strong{display:block;font-size:12px;margin:7px 0 2px}.quick small{color:var(--muted);font-size:10px}.quick em{font-style:normal;font-size:18px;color:var(--teal)}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.field label{display:block;font-size:11px;font-weight:750;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #dce5e8;background:#fff;border-radius:9px;padding:11px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #147d7015}.field.full{grid-column:1/-1}.mutedbox{padding:12px 14px;background:#f3f7f8;border-radius:10px;color:var(--muted);font-size:11px}.result{border-radius:13px;padding:18px;background:#f6f9f9;border:1px solid var(--line);margin-top:15px}.result h3{margin:6px 0;font-size:20px}.resultgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:13px 0}.resultcell{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px}.resultcell small{display:block;color:var(--muted);font-size:10px}.resultcell b{font-size:13px}.checklist{display:grid;gap:9px;margin-top:12px}.check{display:flex;gap:9px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:9px;background:white;font-size:12px}.check input{accent-color:var(--teal);margin-top:2px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:11px}th{color:var(--muted);font-weight:750;background:#fafcfc}td{font-weight:550}.actions{display:flex;gap:7px;flex-wrap:wrap}.mini{padding:7px 9px;font-size:10px}.progress{height:7px;background:#edf1f2;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--teal);border-radius:20px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:15px}.metric{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.metric:last-child{border:0}.metric span{color:var(--muted)}.modalback{display:none;position:fixed;inset:0;background:#071b29a8;z-index:20;align-items:center;justify-content:center;padding:18px}.modalback.show{display:flex}.modal{width:min(560px,100%);background:white;border-radius:16px;padding:22px;max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modalhead h2{font-size:18px;margin:0}.x{border:0;background:#f1f4f5;border-radius:8px;padding:6px 10px}.toast{position:fixed;right:22px;bottom:22px;background:var(--navy);color:white;padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;display:none;z-index:30}.toast.show{display:block}.footnote{font-size:10px;color:var(--muted);margin-top:14px}.mobilehead{display:none}
+@media(max-width:950px){.app{grid-template-columns:190px 1fr}.content{padding:23px 20px}.top{padding:0 20px}.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}
+@media(max-width:650px){.app{display:block}.side{position:sticky;top:0;z-index:8;padding:12px 14px;gap:10px}.brand{font-size:16px}.brand small{display:none}.nav{display:flex;overflow:auto;gap:5px}.nav button{white-space:nowrap;padding:9px 10px;font-size:11px}.nav button i{display:none}.sidefoot{display:none}.top{height:48px;padding:0 16px;position:static}.content{padding:18px 13px 35px}.heading{align-items:flex-start;flex-direction:column}.heading h1{font-size:23px}.stats{gap:8px}.stat{padding:13px}.statvalue{font-size:23px}.quick{grid-template-columns:1fr}.twocol{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.resultgrid{grid-template-columns:1fr 1fr}.topright .live{display:none}}
+</style>
 </head>
 <body>
-  <div class="card">
-    <h1>HeatSafe Local</h1>
-    <h2>Hyperlocal Heat Risk and Worker Safety System</h2>
-    <p>Protecting outdoor workers through localized heat-risk monitoring.</p>
-    <p>Stay hydrated. Take regular breaks. Stay safe.</p>
-  </div>
-</body>
-</html>
+<div class="app">
+<aside class="side">
+<div class="brand">HeatSafe <span>Local</span><small>WORKER SAFETY PLATFORM</small></div>
+<nav class="nav" id="nav">
+<button class="active" data-page="dashboard"><i>▦</i> Overview</button>
+<button data-page="sites"><i>⌖</i> Worksites</button>
+<button data-page="assessment"><i>◉</i> Heat assessment</button>
+<button data-page="actions"><i>✓</i> Safety actions</button>
+<button data-page="reports"><i>▤</i> Reports</button>
+</nav>
+<div class="sidefoot">Climate adaptation · Occupational safety<br>India-focused prototype</div>
+</aside>
+<main class="main">
+<div class="top"><div class="crumb" id="crumb">Overview</div><div class="topright"><div class="live"><span class="dot"></span> DEMO WORKSPACE</div><div class="avatar">HS</div></div></div>
+<div class="content">
+<section class="page active" id="page-dashboard">
+<div class="heading"><div><div class="eyebrow">WORKSPACE / OVERVIEW</div><h1>Good day, Safety Team</h1><div class="sub">Monitor worksite conditions and keep preventive actions moving.</div></div><button class="btn primary" onclick="go('assessment')">＋ New assessment</button></div>
+<div class="stats">
+<div class="stat"><div class="statlabel">REGISTERED WORKSITES</div><div class="statvalue" id="statSites">2</div><div class="statnote">Active in this workspace</div></div>
+<div class="stat"><div class="statlabel">ASSESSMENTS</div><div class="statvalue" id="statAssess">0</div><div class="statnote">Recorded in this browser</div></div>
+<div class="stat"><div class="statlabel">OPEN SAFETY ACTIONS</div><div class="statvalue" id="statOpen">0</div><div class="statnote">Awaiting completion</div></div>
+<div class="stat"><div class="statlabel">ACTIONS COMPLETED</div><div class="statvalue" id="statDone">0</div><div class="statnote">Documented in this browser</div></div>
+</div>
+<div class="layout">
+<div>
+<div class="panel"><div class="panelhead"><h2>Worksite monitoring</h2><button class="btn outline mini" onclick="go('sites')">View all</button></div><div id="dashSites" class="site-list"></div></div>
+<div class="panel"><div class="panelhead"><h2>Quick actions</h2><small>Manage your safety workflow</small></div><div class="quick">
+<button onclick="go('assessment')"><em>◉</em><strong>Run assessment</strong><small>Review site conditions</small></button>
+<button onclick="go('actions')"><em>✓</em><strong>Track actions</strong><small>Update task completion</small></button>
+<button onclick="go('reports')"><em>▤</em><strong>Generate report</strong><small>Export site activity</small></button>
+</div></div>
+</div>
+<div>
+<div class="panel"><div class="panelhead"><h2>Attention & follow-up</h2><span class="badge amber" id="alertCount">0 OPEN</span></div><div id="dashAlerts"></div></div>
+<div class="panel"><div class="panelhead"><h2>Safety performance</h2><small>Workspace records</small></div><div class="metric"><span>Action completion</span><b id="completion">0%</b></div><div class="progress"><span id="completionBar" style="width:0%"></span></div><div class="metric" style="margin-top:12px"><span>Assessment records</span><b id="assessMetric">0</b></div><div class="metric"><span>Unresolved actions</span><b id="openMetric">0</b></div></div>
+</div></div>
+<div class="footnote">Prototype workspace · Sample worksite entries are illustrative. No live sensor or weather feed is connected.</div>
+</section>
+
+<section class="page" id="page-sites">
+<div class="heading"><div><div class="eyebrow">WORKSPACE / LOCATIONS</div><h1>Worksites</h1><div class="sub">Manage locations and the conditions recorded at each site.</div></div><button class="btn primary" onclick="openModal('siteModal')">＋ Add worksite</button></div>
+<div class="stats"><div class="stat"><div class="statlabel">TOTAL WORKSITES</div><div class="statvalue" id="siteTotal">2</div><div class="statnote">In this workspace</div></div><div class="stat"><div class="statlabel">ASSESSMENTS LOGGED</div><div class="statvalue" id="siteAssess">0</div><div class="statnote">All worksites</div></div><div class="stat"><div class="statlabel">OPEN ACTIONS</div><div class="statvalue" id="siteOpen">0</div><div class="statnote">Needs follow-up</div></div><div class="stat"><div class="statlabel">COMPLETED ACTIONS</div><div class="statvalue" id="siteDone">0</div><div class="statnote">Recorded</div></div></div>
+<div class="panel"><div class="panelhead"><h2>Registered locations</h2><small id="siteCountLabel">2 locations</small></div><div class="tablewrap"><table><thead><tr><th>WORKSITE</th><th>LOCATION</th><th>TYPE</th><th>LAST ASSESSMENT</th><th>OPEN ACTIONS</th><th></th></tr></thead><tbody id="siteRows"></tbody></table></div></div>
+</section>
+
+<section class="page" id="page-assessment">
+<div class="heading"><div><div class="eyebrow">WORKSPACE / RISK REVIEW</div><h1>Heat assessment</h1><div class="sub">Record site conditions and create a traceable preventive-action review.</div></div></div>
+<div class="layout">
+<div class="panel"><div class="panelhead"><h2>Worksite conditions</h2><span class="badge">NEW REVIEW</span></div>
+<div class="formgrid">
+<div class="field full"><label>Worksite</label><select id="aSite"></select></div>
+<div class="field"><label>Air temperature (°C)</label><input id="aTemp" type="number" min="-10" max="60" value="37"></div>
+<div class="field"><label>Relative humidity (%)</label><input id="aHum" type="number" min="0" max="100" value="65"></div>
+<div class="field"><label>Physical workload</label><select id="aWork"><option>Light</option><option selected>Moderate</option><option>Heavy</option></select></div>
+<div class="field"><label>Sun / shade exposure</label><select id="aSun"><option>Shaded</option><option>Partial shade</option><option selected>Direct sun</option></select></div>
+<div class="field"><label>Acclimatization</label><select id="aAccl"><option>Yes</option><option>No</option><option selected>Unknown</option></select></div>
+<div class="field"><label>Measurement source</label><select id="aSource"><option>Manual example input</option><option>On-site instrument reading</option><option>Authorized weather source</option></select></div>
+<div class="field full"><label>Additional site notes</label><textarea id="aNotes" rows="2" placeholder="Optional site observations"></textarea></div>
+</div>
+<div class="mutedbox" style="margin-top:14px">Assessment status: preliminary screening only. A weather-only input set is not a validated occupational heat-stress measurement. WBGT-based assessment requires suitable instruments and work-rate / clothing context.</div>
+<button class="btn primary" style="margin-top:15px" onclick="assess()">Assess conditions & create action plan →</button>
+</div>
+<div class="panel"><div class="panelhead"><h2>Assessment output</h2><span class="badge amber">PRELIMINARY</span></div><div id="assessmentOutput" class="empty">Enter worksite conditions and select “Assess conditions”. Your result and recommended checklist will appear here.</div></div>
+</div>
+</section>
+
+<section class="page" id="page-actions">
+<div class="heading"><div><div class="eyebrow">WORKSPACE / FOLLOW-THROUGH</div><h1>Safety actions</h1><div class="sub">Assign, acknowledge and record completion of preventive measures.</div></div><button class="btn outline" onclick="exportCSV()">↓ Export actions</button></div>
+<div class="stats"><div class="stat"><div class="statlabel">TOTAL ACTIONS</div><div class="statvalue" id="actTotal">0</div></div><div class="stat"><div class="statlabel">OPEN</div><div class="statvalue" id="actOpen">0</div></div><div class="stat"><div class="statlabel">IN PROGRESS</div><div class="statvalue" id="actProgress">0</div></div><div class="stat"><div class="statlabel">COMPLETED</div><div class="statvalue" id="actDone">0</div></div></div>
+<div class="panel"><div class="panelhead"><h2>Action register</h2><select id="actionFilter" onchange="renderActions()" style="border:1px solid var(--line);padding:7px;border-radius:8px"><option value="All">All statuses</option><option>Open</option><option>In progress</option><option>Completed</option></select></div><div class="tablewrap"><table><thead><tr><th>PREVENTIVE ACTION</th><th>WORKSITE</th><th>OWNER</th><th>STATUS</th><th>CREATED</th><th>UPDATE</th></tr></thead><tbody id="actionRows"></tbody></table></div><div id="actionEmpty" class="empty" style="display:none">No actions yet. Create an assessment to generate a safety checklist.</div></div>
+</section>
+
+<section class="page" id="page-reports">
+<div class="heading"><div><div class="eyebrow">WORKSPACE / RECORDS</div><h1>Reports & site history</h1><div class="sub">Review recorded conditions, assessments and preventive actions.</div></div><button class="btn primary" onclick="exportReport()">↓ Download report</button></div>
+<div class="stats"><div class="stat"><div class="statlabel">ASSESSMENTS</div><div class="statvalue" id="repAssess">0</div></div><div class="stat"><div class="statlabel">ACTIONS COMPLETED</div><div class="statvalue" id="repDone">0</div></div><div class="stat"><div class="statlabel">OPEN HAZARDS / ACTIONS</div><div class="statvalue" id="repOpen">0</div></div><div class="stat"><div class="statlabel">WORKSITES</div><div class="statvalue" id="repSites">2</div></div></div>
+<div class="twocol"><div class="panel"><div class="panelhead"><h2>Assessment history</h2><small>Latest first</small></div><div id="history"></div></div><div class="panel"><div class="panelhead"><h2>Validation indicators</h2><span class="badge amber">PILOT METRICS</span></div><div class="metric"><span>Assessment agreement</span><b>To be measured</b></div><div class="metric"><span>Alert timeliness</span><b>To be measured</b></div><div class="metric"><span>Data reliability</span><b>To be measured</b></div><div class="metric"><span>Action completion</span><b id="repCompletion">0%</b></div><div class="metric"><span>Usability & operating cost</span><b>To be measured</b></div></div></div>
+<div class="panel"><div class="panelhead"><h2>Data & evidence</h2></div><div class="mutedbox">This prototype stores records in this browser only. No real-time weather API, sensor network, external account, or cloud database is connected. Validate assessment outputs against suitable heat-stress measurements and expert-reviewed procedures before workplace use.</div></div>
+</section>
+</div></main></div>
+
+<div class="modalback" id="siteModal"><div class="modal"><div class="modalhead"><h2>Add a worksite</h2><button class="x" onclick="closeModal('siteModal')">✕</button></div><div class="formgrid"><div class="field full"><label>Worksite name</label><input id="newSiteName" placeholder="e.g. Project Site C"></div><div class="field"><label>Location</label><input id="newSiteLoc" placeholder="City / area"></div><div class="field"><label>Worksite type</label><select id="newSiteType"><option>Construction</option><option>Road maintenance</option><option>Agriculture</option><option>Delivery operations</option><option>Industrial outdoor</option><option>Other</option></select></div></div><button class="btn primary" style="margin-top:16px" onclick="addSite()">Save worksite</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='heatsafe_local_submission_v1';
+const initial={sites:[{id:'s1',name:'Construction Site A',location:'Hyderabad',type:'Construction'},{id:'s2',name:'Road Work Zone B',location:'Hyderabad',type:'Road maintenance'}],assessments:[],actions:[]};
+let db=load();
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY));return x&&x.sites?x:structuredClone(initial)}catch(e){return structuredClone(initial)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function date(){return new Date().toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})}
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2300)}
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById('page-'+p).classList.add('active');document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===p));document.getElementById('crumb').textContent=({dashboard:'Overview',sites:'Worksites',assessment:'Heat assessment',actions:'Safety actions',reports:'Reports & site history'})[p];if(p==='assessment')fillSiteSelect();renderAll();window.scrollTo(0,0)}
+document.getElementById('nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
+function openModal(id){document.getElementById(id).classList.add('show')}function closeModal(id){document.getElementById(id).classList.remove('show')}
+function addSite(){let n=document.getElementById('newSiteName').value.trim(),l=document.getElementById('newSiteLoc').value.trim(),t=document.getElementById('newSiteType').value;if(!n){toast('Enter a worksite name');return}db.sites.push({id:'s'+Date.now(),name:n,location:l||'Not specified',type:t});save();closeModal('siteModal');document.getElementById('newSiteName').value='';document.getElementById('newSiteLoc').value='';toast('Worksite added')}
+function fillSiteSelect(){let s=document.getElementById('aSite'),old=s.value;s.innerHTML=db.sites.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');if(db.sites.some(x=>x.id===old))s.value=old}
+function siteName(id){return db.sites.find(s=>s.id===id)?.name||'Removed worksite'}
+function actionsFor(id){return db.actions.filter(a=>a.assessmentId===id)}
+function renderAll(){const done=db.actions.filter(a=>a.status==='Completed').length,open=db.actions.filter(a=>a.status==='Open').length,prog=db.actions.filter(a=>a.status==='In progress').length,total=db.actions.length,percent=total?Math.round(done/total*100):0;
+['statSites','siteTotal','repSites'].forEach(id=>document.getElementById(id).textContent=db.sites.length);
+['statAssess','siteAssess','repAssess','assessMetric'].forEach(id=>document.getElementById(id).textContent=db.assessments.length);
+['statOpen','siteOpen','openMetric','repOpen'].forEach(id=>document.getElementById(id).textContent=open+prog);
+['statDone','siteDone','repDone'].forEach(id=>document.getElementById(id).textContent=done);
+['completion','repCompletion'].forEach(id=>document.getElementById(id).textContent=percent+'%');document.getElementById('completionBar').style.width=percent+'%';
+document.getElementById('alertCount').textContent=(open+prog)+' OPEN';document.getElementById('actTotal').textContent=total;document.getElementById('actOpen').textContent=open;document.getElementById('actProgress').textContent=prog;document.getElementById('actDone').textContent=done;
+renderDashSites();renderSites();renderDashAlerts();renderActions();renderHistory();if(document.getElementById('aSite'))fillSiteSelect()}
+function renderDashSites(){let el=document.getElementById('dashSites');if(!db.sites.length){el.innerHTML='<div class="empty">No worksites added</div>';return}el.innerHTML=db.sites.slice(0,5).map(s=>{let last=db.assessments.filter(a=>a.siteId===s.id).at(-1),risk=last?last.level:'Not assessed';return `<div class="site"><div class="siteicon">⌂</div><div class="siteinfo"><b>${esc(s.name)}</b><small>${esc(s.location)} · ${esc(s.type)}</small></div><span class="badge ${last?last.level==='Review recommended'?'amber':'green':''}">${esc(risk)}</span></div>`}).join('')}
+function renderDashAlerts(){let el=document.getElementById('dashAlerts'),items=db.actions.filter(a=>a.status!=='Completed').slice(0,5);if(!items.length){el.innerHTML='<div class="empty">No pending actions. New recommendations appear here after an assessment.</div>';return}el.innerHTML=items.map(a=>`<div class="alertrow"><span class="alertmark"></span><div><b>${esc(a.title)}</b><small>${esc(siteName(a.siteId))} · ${esc(a.status)}</small></div></div>`).join('')}
+function renderSites(){document.getElementById('siteCountLabel').textContent=db.sites.length+' locations';let el=document.getElementById('siteRows');el.innerHTML=db.sites.map(s=>{let last=db.assessments.filter(a=>a.siteId===s.id).at(-1),pending=db.actions.filter(a=>a.siteId===s.id&&a.status!=='Completed').length;return `<tr><td><b>${esc(s.name)}</b></td><td>${esc(s.location)}</td><td>${esc(s.type)}</td><td>${last?esc(last.date):'—'}</td><td>${pending}</td><td><button class="btn soft mini" onclick="startSiteAssessment('${s.id}')">Assess</button></td></tr>`}).join('')}
+function startSiteAssessment(id){go('assessment');document.getElementById('aSite').value=id}
+function assess(){let siteId=document.getElementById('aSite').value,t=Number(document.getElementById('aTemp').value),h=Number(document.getElementById('aHum').value),work=document.getElementById('aWork').value,sun=document.getElementById('aSun').value,accl=document.getElementById('aAccl').value,source=document.getElementById('aSource').value,notes=document.getElementById('aNotes').value;if(!siteId||!Number.isFinite(t)||t< -10||t>60||!Number.isFinite(h)||h<0||h>100){toast('Check the temperature and humidity values');return}
+let factors=[];if(t>=35)factors.push('High air temperature entered');else if(t>=32)factors.push('Elevated air temperature entered');if(h>=70)factors.push('High relative humidity entered');if(work==='Heavy')factors.push('Heavy physical workload');if(sun==='Direct sun')factors.push('Direct sun exposure');if(accl!=='Yes')factors.push('Acclimatization not confirmed');let score=(t>=35?2:t>=32?1:0)+(h>=70?1:0)+(work==='Heavy'?1:0)+(sun==='Direct sun'?1:0)+(accl!=='Yes'?1:0);let level=score>=4?'Multiple review triggers':score>=2?'Review recommended':'Continue monitoring';let rec=['Confirm drinking water access and planned hydration breaks.','Check availability of shaded or cooler recovery areas.','Review work-rest arrangements against applicable occupational guidance.','Brief workers on heat-illness symptoms and the site escalation procedure.'];if(work==='Heavy')rec.push('Review task intensity, staffing and opportunities to reduce physical workload.');if(accl!=='Yes')rec.push('Have a supervisor review acclimatization arrangements for affected workers.');let id='a'+Date.now(),record={id,siteId,temp:t,humidity:h,work,sun,accl,source,notes,factors,level,date:date()};db.assessments.push(record);rec.forEach((r,i)=>db.actions.push({id:'x'+Date.now()+i,assessmentId:id,siteId,title:r,owner:'Site supervisor',status:'Open',created:date()}));save();let out=document.getElementById('assessmentOutput');out.className='result';out.innerHTML=`<span class="badge amber">PRELIMINARY SCREENING</span><h3>${esc(level)}</h3><div class="sub">${esc(siteName(siteId))} · ${esc(record.date)}</div><div class="resultgrid"><div class="resultcell"><small>Air temperature</small><b>${t} °C</b></div><div class="resultcell"><small>Humidity</small><b>${h}%</b></div><div class="resultcell"><small>Workload</small><b>${esc(work)}</b></div></div><b style="font-size:12px">Contributing factors</b><div class="checklist">${(factors.length?factors:['No demo trigger selected; continue routine monitoring.']).map(x=>`<div class="check">${esc(x)}</div>`).join('')}</div><b style="font-size:12px;display:block;margin-top:15px">Recommended supervisor checklist</b><div class="checklist">${rec.map((x,i)=>`<label class="check"><input type="checkbox" onchange="completeFromAssessment('${id}',${i},this.checked)"><span>${esc(x)}</span></label>`).join('')}</div><div class="mutedbox" style="margin-top:13px">Source: ${esc(source)}. ${notes?'Site note: '+esc(notes):''} This screening logic is illustrative, not a validated occupational heat-stress index. Weather-only data cannot determine worker heat stress; suitable WBGT measurement and expert-reviewed procedures may be required.</div><button class="btn outline" style="margin-top:12px" onclick="go('actions')">Open action register →</button>`;toast('Assessment saved and action plan created')}
+function completeFromAssessment(id,index,checked){let a=db.actions.filter(x=>x.assessmentId===id)[index];if(a){a.status=checked?'Completed':'Open';save()}}
+function renderActions(){let f=document.getElementById('actionFilter')?.value||'All',arr=db.actions.filter(a=>f==='All'||a.status===f),el=document.getElementById('actionRows');el.innerHTML=arr.map(a=>`<tr><td>${esc(a.title)}</td><td>${esc(siteName(a.siteId))}</td><td>${esc(a.owner)}</td><td><span class="badge ${a.status==='Completed'?'green':a.status==='In progress'?'amber':''}">${esc(a.status)}</span></td><td>${esc(a.created)}</td><td><div class="actions"><button class="btn outline mini" onclick="setAction('${a.id}','In progress')">Start</button><button class="btn soft mini" onclick="setAction('${a.id}','Completed')">Done</button></div></td></tr>`).join('');document.getElementById('actionEmpty').style.display=arr.length?'none':'block'}
+function setAction(id,status){let a=db.actions.find(x=>x.id===id);if(a){a.status=status;save();toast('Action updated')}}
+function renderHistory(){let el=document.getElementById('history'),arr=[...db.assessments].reverse().slice(0,8);el.innerHTML=arr.length?arr.map(a=>`<div class="alertrow"><span class="alertmark"></span><div style="flex:1"><b>${esc(siteName(a.siteId))} · ${esc(a.level)}</b><small>${esc(a.date)} · ${a.temp}°C · ${a.humidity}% RH · ${esc(a.source)}</small></div></div>`).join(''):'<div class="empty">Assessment records will appear here.</div>'}
+function csvDownload(name,rows){let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n'),blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+function exportCSV(){csvDownload('HeatSafe-Local-Actions.csv',[['Action','Worksite','Owner','Status','Created'],...db.actions.map(a=>[a.title,siteName(a.siteId),a.owner,a.status,a.created])]);toast('Action register exported')}
+function exportReport(){let rows=[['HEATSAFE LOCAL — SITE ACTIVITY REPORT'],['Generated',date()],[],['ASSESSMENTS'],['Worksite','Date','Temperature °C','Humidity %','Workload','Exposure','Acclimatization','Screening result','Source','Notes'],...db.assessments.map(a=>[siteName(a.siteId),a.date,a.temp,a.humidity,a.work,a.sun,a.accl,a.level,a.source,a.notes]),[],['ACTIONS'],['Action','Worksite','Owner','Status','Created'],...db.actions.map(a=>[a.title,siteName(a.siteId),a.owner,a.status,a.created])];csvDownload('HeatSafe-Local-Report.csv',rows);toast('Report downloaded')}
+renderAll();
+</script>
+</body></html>
